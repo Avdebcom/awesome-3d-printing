@@ -1,0 +1,480 @@
+{
+  "title": "Awesome 3D Printing",
+  "description": "A curated list of awesome 3D printing software, tools and resources",
+  "intro": "Slicers, firmware, printer control, CAD, mesh tools, model libraries and guides for FDM and resin printing.",
+  "owner_name": "AVDEB",
+  "owner_url": "https://avdeb.com",
+  "sections": [
+    {
+      "name": "Slicers",
+      "description": "Turn 3D models into G-code"
+    },
+    {
+      "name": "Firmware"
+    },
+    {
+      "name": "Printer Control and Monitoring"
+    },
+    {
+      "name": "CAD and Modeling"
+    },
+    {
+      "name": "Mesh Viewing and Repair"
+    },
+    {
+      "name": "Online Generators",
+      "description": "Make printable models in the browser without CAD"
+    },
+    {
+      "name": "Model Repositories"
+    },
+    {
+      "name": "Open-Source Hardware"
+    },
+    {
+      "name": "Calibration and Guides"
+    },
+    {
+      "name": "Communities"
+    },
+    {
+      "name": "Related Lists"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Bambu Studio",
+      "url": "https://github.com/bambulab/BambuStudio",
+      "description": "Open-source slicer for Bambu Lab printers, based on PrusaSlicer",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "Cura",
+      "url": "https://github.com/Ultimaker/Cura",
+      "description": "UltiMaker's open-source slicer with a large plugin marketplace",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "Kiri:Moto",
+      "url": "https://grid.space/kiri/",
+      "description": "Browser-based slicer for FDM, SLA, CNC and laser",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "OrcaSlicer",
+      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+      "description": "Community slicer with built-in calibration tests and profiles for many printers",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "PrusaSlicer",
+      "url": "https://github.com/prusa3d/PrusaSlicer",
+      "description": "Feature-rich open-source slicer from Prusa Research with broad printer support",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "Slic3r",
+      "url": "https://github.com/slic3r/Slic3r",
+      "description": "The original open-source G-code generator many modern slicers are based on",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "SuperSlicer",
+      "url": "https://github.com/supermerill/SuperSlicer",
+      "description": "PrusaSlicer fork with extra settings and calibration tools",
+      "section": "Slicers",
+      "source": "seed"
+    },
+    {
+      "name": "ESP3D",
+      "url": "https://github.com/luc-github/ESP3D",
+      "description": "Firmware for ESP8266/ESP32 used with 3D printers.",
+      "section": "Firmware",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "kiauh",
+      "url": "https://github.com/dw-0/kiauh",
+      "description": "Helper for installing and updating Klipper firmware.",
+      "section": "Firmware",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Klipper",
+      "url": "https://github.com/Klipper3d/klipper",
+      "description": "Firmware that offloads motion planning to a host computer for faster, smoother printing",
+      "section": "Firmware",
+      "source": "seed"
+    },
+    {
+      "name": "Marlin",
+      "url": "https://github.com/MarlinFirmware/Marlin",
+      "description": "The most widely used firmware for RepRap-style 3D printers",
+      "section": "Firmware",
+      "source": "seed"
+    },
+    {
+      "name": "Prusa Firmware",
+      "url": "https://github.com/prusa3d/Prusa-Firmware",
+      "description": "Firmware for Prusa i3 MK3-series printers",
+      "section": "Firmware",
+      "source": "seed"
+    },
+    {
+      "name": "RepRapFirmware",
+      "url": "https://github.com/Duet3D/RepRapFirmware",
+      "description": "Firmware for Duet electronics with a web interface and G-code macros",
+      "section": "Firmware",
+      "source": "seed"
+    },
+    {
+      "name": "bambuddy",
+      "url": "https://github.com/maziggy/bambuddy",
+      "description": "Self-hosted command center for managing Bambu Lab printers.",
+      "section": "Printer Control and Monitoring",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Fluidd",
+      "url": "https://github.com/fluidd-core/fluidd",
+      "description": "Responsive web interface for Klipper",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "KlipperScreen",
+      "url": "https://github.com/KlipperScreen/KlipperScreen",
+      "description": "Touchscreen interface for Klipper",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "Mainsail",
+      "url": "https://github.com/mainsail-crew/mainsail",
+      "description": "Lightweight web interface for Klipper",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "Moonraker",
+      "url": "https://github.com/Arksine/moonraker",
+      "description": "API web server that connects Klipper to front ends and integrations",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "Obico",
+      "url": "https://github.com/TheSpaghettiDetective/obico-server",
+      "description": "Self-hostable AI print failure detection and remote access for OctoPrint and Klipper",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "OctoPrint",
+      "url": "https://github.com/OctoPrint/OctoPrint",
+      "description": "Web interface to control and monitor a printer, with hundreds of plugins",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "Spoolman",
+      "url": "https://github.com/Donkie/Spoolman",
+      "description": "Self-hosted filament spool inventory that integrates with Klipper and OctoPrint",
+      "section": "Printer Control and Monitoring",
+      "source": "seed"
+    },
+    {
+      "name": "Blender",
+      "url": "https://www.blender.org",
+      "description": "Open-source 3D creation suite, good for sculpted and organic models",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "BOSL2",
+      "url": "https://github.com/BelfrySCAD/BOSL2",
+      "description": "Library of shapes, threads and attachments for OpenSCAD",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "build123d",
+      "url": "https://github.com/gumyr/build123d",
+      "description": "Python CAD framework built on the OpenCascade kernel",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "CADAM",
+      "url": "https://github.com/Adam-CAD/CADAM",
+      "description": "Open source text-to-CAD web application for creating CAD models.",
+      "section": "CAD and Modeling",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "CadQuery",
+      "url": "https://github.com/CadQuery/cadquery",
+      "description": "Python library for building parametric CAD models",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "dune3d",
+      "url": "https://github.com/dune3d/dune3d",
+      "description": "3D CAD application for modeling and design.",
+      "section": "CAD and Modeling",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "dust3d",
+      "url": "https://github.com/huxingyi/dust3d",
+      "description": "Cross-platform software for creating low poly 3D models.",
+      "section": "CAD and Modeling",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "FreeCAD",
+      "url": "https://www.freecad.org",
+      "description": "Open-source parametric 3D CAD modeler",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "OpenSCAD",
+      "url": "https://openscad.org",
+      "description": "Script-based solid CAD modeler for parametric parts",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "SolveSpace",
+      "url": "https://solvespace.com",
+      "description": "Lightweight parametric 2D and 3D CAD",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "Tinkercad",
+      "url": "https://www.tinkercad.com",
+      "description": "Free browser-based beginner CAD from Autodesk",
+      "section": "CAD and Modeling",
+      "source": "seed"
+    },
+    {
+      "name": "ADMesh",
+      "url": "https://github.com/admesh/admesh",
+      "description": "Command-line tool and library for processing and repairing STL files",
+      "section": "Mesh Viewing and Repair",
+      "source": "seed"
+    },
+    {
+      "name": "F3D",
+      "url": "https://github.com/f3d-app/f3d",
+      "description": "Fast, minimalist 3D viewer for STL, 3MF, OBJ and more",
+      "section": "Mesh Viewing and Repair",
+      "source": "seed"
+    },
+    {
+      "name": "MeshLab",
+      "url": "https://www.meshlab.net",
+      "description": "Open-source system for processing and editing triangle meshes",
+      "section": "Mesh Viewing and Repair",
+      "source": "seed"
+    },
+    {
+      "name": "sdf",
+      "url": "https://github.com/fogleman/sdf",
+      "description": "Simple SDF mesh generation tool in Python.",
+      "section": "Mesh Viewing and Repair",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "STL Repair Tool",
+      "url": "https://avdeb.com/tools/stl-repair/",
+      "description": "Fills holes and fixes non-manifold edges and flipped normals to return a watertight STL",
+      "section": "Mesh Viewing and Repair",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "STL Viewer",
+      "url": "https://avdeb.com/tools/stl-viewer/",
+      "description": "Preview STL, 3MF or OBJ files in the browser with measurements; files are not uploaded",
+      "section": "Mesh Viewing and Repair",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "3D Text Generator",
+      "url": "https://avdeb.com/tools/text-to-stl/",
+      "description": "Make name plates, desk wedges or loose 3D letters from up to three lines of text",
+      "section": "Online Generators",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "Cookie Cutter Generator",
+      "url": "https://avdeb.com/tools/cookie-cutter-generator/",
+      "description": "Build a cookie cutter STL from an image or text",
+      "section": "Online Generators",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "Image to STL Converter",
+      "url": "https://avdeb.com/tools/image-to-stl/",
+      "description": "Turn a logo or drawing into a raised 3D model on a base plate",
+      "section": "Online Generators",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "Lithophane Maker",
+      "url": "https://avdeb.com/tools/lithophane-maker/",
+      "description": "Convert a photo into a lithophane STL",
+      "section": "Online Generators",
+      "own": true,
+      "source": "seed"
+    },
+    {
+      "name": "Cults",
+      "url": "https://cults3d.com",
+      "description": "Marketplace for free and paid printable models",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "MakerWorld",
+      "url": "https://makerworld.com",
+      "description": "Bambu Lab's model library with ready-to-print profiles",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "manyfold",
+      "url": "https://github.com/manyfold3d/manyfold",
+      "description": "Self-hosted digital asset manager for 3D print files.",
+      "section": "Model Repositories",
+      "source": "github",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "NIH 3D",
+      "url": "https://3d.nih.gov",
+      "description": "Free scientific and medical models from the US National Institutes of Health",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "Printables",
+      "url": "https://www.printables.com",
+      "description": "Prusa's model library with remixes, contests and rewards",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "Smithsonian 3D",
+      "url": "https://3d.si.edu",
+      "description": "Scanned museum objects you can download and print",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "Thangs",
+      "url": "https://thangs.com",
+      "description": "Model search engine with geometric search across repositories",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "Thingiverse",
+      "url": "https://www.thingiverse.com",
+      "description": "One of the oldest and largest free model libraries",
+      "section": "Model Repositories",
+      "source": "seed"
+    },
+    {
+      "name": "Enraged Rabbit Carrot Feeder",
+      "url": "https://github.com/Carrot-collective/ERCF_v2",
+      "description": "Open-source multi-material unit for Klipper printers",
+      "section": "Open-Source Hardware",
+      "source": "seed"
+    },
+    {
+      "name": "Voron Design",
+      "url": "https://vorondesign.com",
+      "description": "Open-source, high-speed CoreXY printers you build yourself",
+      "section": "Open-Source Hardware",
+      "source": "seed"
+    },
+    {
+      "name": "Ellis' Print Tuning Guide",
+      "url": "https://ellis3dp.com/Print-Tuning-Guide/",
+      "description": "Detailed guide to tuning and calibrating FDM printers",
+      "section": "Calibration and Guides",
+      "source": "seed"
+    },
+    {
+      "name": "RepRap Wiki",
+      "url": "https://reprap.org/wiki/RepRap",
+      "description": "Home of open-source 3D printing, with documentation on hardware and firmware",
+      "section": "Calibration and Guides",
+      "source": "seed"
+    },
+    {
+      "name": "Simplify3D Print Quality Guide",
+      "url": "https://www.simplify3d.com/resources/print-quality-troubleshooting/",
+      "description": "Picture-based troubleshooting of common print problems",
+      "section": "Calibration and Guides",
+      "source": "seed"
+    },
+    {
+      "name": "Teaching Tech Calibration",
+      "url": "https://teachingtechyt.github.io/calibration.html",
+      "description": "Interactive generator for calibration G-code",
+      "section": "Calibration and Guides",
+      "source": "seed"
+    },
+    {
+      "name": "r/3Dprinting",
+      "url": "https://www.reddit.com/r/3Dprinting/",
+      "description": "Large community for questions, troubleshooting and show-and-tell",
+      "section": "Communities",
+      "source": "seed"
+    },
+    {
+      "name": "r/FixMyPrint",
+      "url": "https://www.reddit.com/r/FixMyPrint/",
+      "description": "Get help diagnosing failed or ugly prints",
+      "section": "Communities",
+      "source": "seed"
+    },
+    {
+      "name": "awesome-3d-printing",
+      "url": "https://github.com/ad-si/awesome-3d-printing",
+      "description": "Another curated list of 3D printing resources",
+      "section": "Related Lists",
+      "source": "seed"
+    },
+    {
+      "name": "awesome-maker",
+      "url": "https://github.com/digitalhackerspace/awesome-maker",
+      "description": "Curated list of maker resources",
+      "section": "Related Lists",
+      "source": "seed"
+    }
+  ]
+}

@@ -1,18 +1,11 @@
 # Contribution Guidelines
 
-## Adding to this list
+Thanks for helping improve Awesome 3D Printing!
 
-Please ensure your pull request adheres to the following guidelines:
+- Edit [data/list.json](data/list.json): README.md is generated from it, so README-only edits are overwritten.
+- One resource per pull request, in the most fitting section.
+- Use the format `{"name": "...", "url": "...", "description": "...", "section": "..."}`. Keep the description short, neutral and ending with a period.
+- Only add resources that are actively maintained and genuinely useful. No paid-only listings without a free tier, no referral links.
+- Check your spelling and that the link works.
 
-- Search previous suggestions before making a new one,
-    as yours may be a duplicate.
-- Make sure the resource is useful before submitting.
-- Make an individual pull request for each suggestion.
-- Use [title-casing](https://capitalizemytitle.com) (AP style).
-- Use the following format: `[Resource Name](link) - Description text.`
-- New categories or improvements to the existing categorization are welcome.
-- Check your spelling and grammar.
-- Make sure your text editor is set to remove trailing whitespace.
-- The pull request and commit should have a useful title.
-
-Thank you for your suggestions!
+Some updates are proposed automatically (new popular open-source projects, dead links). They are reviewed by a human before merging.
